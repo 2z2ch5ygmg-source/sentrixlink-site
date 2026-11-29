@@ -1,0 +1,146 @@
+/* 2026-11-29 레이아웃 개편 (사용자 「추천안대로 반영」, 검토서 site/review-20261129/LAYOUT-REVIEW.html).
+   DESIGN.md 9장 「Confirmed compromise」·「Decisions after the D1 full-screen canvas」·「Final-canvas round 2」 기준:
+   중립 회색 바탕 + 흰 카드, 주황은 구역마다 채운 행동 하나, 둥글기 2단(카드 20 · 화면/입력 12), 제목 크기 · 정렬 하나,
+   남색 띠 없앰(끝 행동 띠 하나만 잉크색), 같은 틀 반복 · 주황 원 화살표 · 옅은 주황 강조 상자 · 3단 글머리 정리, CP는 파랑+검정. */
+:root{
+  --bg:#F4F5F7; --surface:#FFFFFF; --navy:#1B1C1F; --ink:#1B1C1F; --ink-2:#3C4043; --muted:#5F6368; --muted-2:#5F6368; --hint:#80868B;
+  --line:#E5E7EA; --line-2:#E5E7EA; --line-3:#EEF0F3; --line-btn:#D1D5DA;
+  --on-navy-accent:#FF8A3D; --on-navy-track:#3C4043;
+  --radius-card:20px; --radius-field:12px;
+  --h1:56px; --h2:44px; --lead:18px; --sec-y:112px;
+}
+@media (max-width:1023px){ :root{ --h1:44px; --h2:36px; --sec-y:96px } }
+@media (max-width:719px){ :root{ --h1:32px; --h2:28px; --lead:16px; --sec-y:64px; --radius-card:20px } }
+
+/* 버튼: 채운 행동은 선명한 주황 하나(DESIGN: filled action vivid orange) */
+.btn--primary{background:#FF6B00;color:#fff}
+.btn--primary:hover{background:#E65F00;color:#fff}
+.sec--navy .btn--primary{background:#FF6B00;color:#fff}
+
+/* 제목: 한 크기 · 한 정렬(왼쪽). 첫 화면만 예외 */
+.h2,.p-next__h{font-size:var(--h2);line-height:1.25;letter-spacing:-0.02em;font-weight:700}
+.p-h1{font-size:var(--h1)}
+.flow__in,.xls__in,.flex__in,.urgent__in,.trio__in,.roles__in,.start__in,.trio__head,.flex__head,.urgent__head{align-items:flex-start!important;text-align:left!important}
+.flow__in .h2,.xls__in .h2,.flex__in .h2,.urgent__in .h2,.trio__in .h2,.roles__in .h2,.start__in .h2{margin-left:0;margin-right:0}
+.flow__in .lead,.xls__in .lead,.flex__in .lead,.urgent__in .lead,.trio__in .lead,.start__in .lead{margin-left:0;text-align:left}
+
+/* 주황 장식 → 잉크 · 회색 (주황은 행동 · 선택에만) */
+.p-soon,.cp-soon{background:#EEF0F3;color:var(--ink-2)}
+.p-tag,.rp__tag,.cp-step{color:var(--muted)}
+.trio__card em{color:var(--muted);font-weight:600}
+.trio__arrow::before{background:#C4C8CE} .trio__arrow::after{border-left-color:#C4C8CE}
+.trio__arrow span{color:var(--muted)}
+.trio__card--cp{box-shadow:none!important;border:0!important}
+.role__note{color:var(--muted)}
+.flw__svg{stroke:#C4C8CE;stroke-width:2}
+.flw__line{stroke-dasharray:none!important}
+.chat__missed,.calls__st,.calls__foot b .calls__n,.chatx__meta em,.urgent__calls em{color:#DC2626}
+.urgent__chain b{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.vl__n{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1.5px #C4C8CE!important}
+
+/* 「한 번 적으면, 끝까지」: 카드 10장 + 주황 원 화살표 → 칸 이름 있는 작은 표 */
+.fixes{padding-top:0}
+.fixes__head{border-bottom:1px solid #D1D5DA;padding-bottom:12px;color:var(--muted)!important}
+.fixes__head span:last-child{color:var(--muted)!important}
+.fixes ul{gap:0!important}
+.fixes li{border-bottom:1px solid var(--line);padding:14px 0!important;background:none!important}
+.fixes__now,.fixes__new{background:none!important;box-shadow:none!important;border:0!important;padding:0 8px!important;border-radius:0!important}
+.fixes__now,.fixes__now *{color:var(--muted)!important}
+.fixes__new,.fixes__new *{color:var(--ink)!important}
+.fixes__arrow{width:24px!important;height:24px!important;background:none!important;border-radius:0!important}
+.fixes__arrow::after{content:"→";display:grid;place-items:center;height:100%;color:#9AA0A6;font-size:20px}
+.fixes__go{display:none!important}
+
+/* 둥글기 2단 */
+.gcard,.trio__card,.calls,.chatx,.scn__card,.vl__card,.cp-feed,.flex__card,.why__table{border-radius:20px}
+.shot-web,.jr__still--web{border-radius:12px}
+
+/* 비교 표(옅은 주황 강조 카드 3장 대신) */
+.why__table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);overflow:hidden;font-size:15px}
+.why__table th,.why__table td{padding:16px 20px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.why__table thead th{font-size:14px;font-weight:600;color:var(--muted);border-bottom:1px solid #D1D5DA;background:#fff}
+.why__table thead th.is-us{color:var(--ink);font-weight:800}
+.why__table tbody th{text-align:left;font-weight:600;color:var(--ink);white-space:nowrap}
+.why__table td{color:var(--muted)} .why__table td.is-us{color:var(--ink);font-weight:700}
+.why__table tr:last-child th,.why__table tr:last-child td{border-bottom:0}
+.flex__why{font-size:24px!important;text-align:left!important;align-self:flex-start}
+
+/* 3단 · 5단 글머리 → 왼쪽 이름 · 오른쪽 설명 한 줄씩(작은 표) */
+.p-rules,.flex__steps{display:grid!important;grid-template-columns:1fr!important;gap:0!important;max-width:880px;width:100%}
+.p-rules li,.flex__steps li{display:grid!important;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:16px 0!important;border-top:0!important;border-bottom:1px solid var(--line)}
+.p-rules li:first-child,.flex__steps li:first-child:first-child{border-top:1px solid #D1D5DA!important}
+.p-rules li::before,.flex__steps li::before{display:none!important}
+.p-rules li strong,.flex__steps li b strong{font-size:16px;font-weight:700;color:var(--ink)}
+.p-rules li span,.flex__steps li span span{font-size:15px;color:var(--muted)}
+.p-rules li em{grid-column:2;font-style:normal;color:var(--muted)}
+@media (max-width:719px){ .p-rules li,.flex__steps li{grid-template-columns:1fr;gap:4px} }
+
+/* 도입 순서: 동그라미 숫자 · 주황 화살표 → 단계 이름만 */
+.steps--plain li{background:rgba(255,255,255,.06)!important;border-radius:20px!important}
+.steps--plain li .n{display:inline!important;width:auto!important;height:auto!important;border:0!important;box-shadow:none!important;background:none!important;font-size:13px!important;font-weight:600;color:var(--on-navy-2)!important}
+.steps--plain li .n::after{content:"단계"}
+.steps--plain li::after,.start__part .arr,.steps--plain .arr{display:none!important}
+
+
+/* HTML로 그린 옛 화면 → D1 시안 그림(자르지 않고 축소만) */
+.shotf{margin:0;border-radius:12px;background:#fff;box-shadow:0 0 0 1px var(--line),0 18px 40px -16px rgba(17,24,42,.22);overflow:hidden;width:100%;max-width:640px}
+.shotf__bar{height:28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#F8F9FA;border-bottom:1px solid var(--line)}
+.shotf__bar i{width:8px;height:8px;border-radius:50%;background:#D1D5DA}
+.shotf__bar em{margin-left:8px;font-style:normal;font-size:11px;font-weight:600;color:var(--muted)}
+.shotf img{display:block;width:100%;height:auto}
+.ph1{width:300px;max-width:100%;margin:0 auto;border-radius:44px;box-shadow:0 0 0 9px #1C1C1E,0 24px 40px -16px rgba(17,24,42,.32);overflow:hidden;background:#fff}
+.ph1 img{display:block;width:100%;height:auto}
+.sxg svg{display:block}
+
+/* CP 페이지: 파랑 포인트 + 검정 바탕(Sentrix 주황 규칙과 별개) */
+body[data-page="cp"]{--accent:#1F8FFF;--accent-ink:#1570D6;--navy:#18181B}
+body[data-page="cp"] .btn--primary{background:#18181B;color:#fff}
+body[data-page="cp"] .btn--primary:hover{background:#000}
+body[data-page="cp"] .cp-soon,body[data-page="cp"] .p-soon{background:#EAF4FF;color:#1570D6}
+body[data-page="cp"] .cp-step,body[data-page="cp"] .p-tag{color:#1570D6}
+body[data-page="cp"] .cp-feed__ic,.cpzone .cp-feed__ic{background:none}
+.cp-feed__ic svg *{stroke:#1F8FFF!important} .cp-feed__ic svg [fill]:not([fill=none]){fill:#1F8FFF!important}
+.cp-feed__dot{background:#1F8FFF}
+.cp-feed__list li.is-new .cp-feed__pay small{color:#1570D6}
+.cpzone .cp-soon{background:#EAF4FF;color:#1570D6}
+.cpzone .btn--primary{background:#18181B}
+body[data-page="cp"] .sec--navy{background:#18181B}
+body[data-page="cp"] .site-header .btn--primary{background:#18181B}
+
+/* 남색 → 밝은 구역: 흰 글자 변수를 잉크로 */
+.sec--light{--on-navy:#1B1C1F;--on-navy-2:#3C4043;--on-navy-3:#5F6368;--on-navy-dim:#9AA0A6;color:var(--ink);background:var(--bg)!important}
+.sec--light .fixes__h,.sec--light .fixes b,.sec--light .fixes a,.sec--light .urgent__stats b,.sec--light .h2{color:var(--ink)}
+.sec--light .fixes__now b{text-decoration-color:#C4C8CE}
+.sec--light .gcard,.sec--light .urgent__card{box-shadow:0 0 0 1px var(--line)}
+.sec--light .fixes__new{padding-right:8px!important}
+/* 구역 바탕 번갈이: 회색(#F4F5F7) · 흰색 */
+section.flow{background:#fff} section.xls{background:var(--bg)} section.flex{background:#fff} section.cpfix{background:#fff} section.roles{background:#fff}
+
+/* Excel · 플렉서 그림은 글 줄과 같은 왼쪽 선에서 시작 */
+.xls__in>figure,.xls__in>.xfig,.flex__in>.flex__card,.flex__in>figure{margin-left:0!important}
+
+/* 구역 머리(제목 · 설명)는 모두 내용 줄의 왼쪽 선에서 시작 */
+.flex__head,.urgent__head,.trio__head,.start__in>.stack,.start__in>.g16,.xls__in>.stack,.roles__in>.stack,.flow__in>.stack{margin-left:0!important;margin-right:auto!important;width:100%;max-width:none!important;align-items:flex-start!important;text-align:left!important}
+section:not(.film):not(.p-hero) .h2,section:not(.film):not(.p-hero) .h2+.lead,.flex__head .lead,.urgent__head .lead,.trio__head .lead,.start__in .lead{text-align:left!important;margin-left:0!important}
+.urgent__chain{justify-content:flex-start!important}
+/* 플렉서 주간 띠: 옅은 회색 상자 + 주황 테두리 칸 → 흰 카드 + 선, 지점마다 같은 선 */
+.flex__week{background:#fff!important;border:1px solid var(--line);border-radius:20px!important}
+.flex__week li{border-radius:12px!important;box-shadow:inset 0 0 0 1px var(--line)!important}
+.flex__week li.is-a,.flex__week li.is-b{box-shadow:inset 0 0 0 1.5px var(--ink)!important}
+.flex__week li.is-off{background:#F8F9FA!important;box-shadow:none!important}
+/* 홈 CP 구역 표지(soon)도 CP 파랑 */
+.cpzone .soon{background:#EAF4FF!important;color:#1570D6!important}
+/* CP 끝 행동 띠(검정) 위의 채운 단추는 CP 파랑, 체험 고리도 CP 파랑 */
+body[data-page="cp"] .sec--navy .btn--primary{background:#1F8FFF;color:#fff}
+body[data-page="cp"] .try__hot,body[data-page="cp"] .try__ring{animation:none;box-shadow:0 0 0 3px #1F8FFF}
+@media (max-width:1023px){ .trio__arrow::after{border-top-color:#C4C8CE!important;border-left-color:transparent!important} }
+/* 비교 표: 휴대폰 폭에서는 줄마다 세 도구를 아래로 */
+@media (max-width:719px){
+  .why__table,.why__table tbody,.why__table tr,.why__table th,.why__table td{display:block;width:100%}
+  .why__table thead{display:none}
+  .why__table tr{padding:14px 16px;border-bottom:1px solid var(--line)}
+  .why__table tr:last-child{border-bottom:0}
+  .why__table tbody th{padding:0 0 8px;border:0;white-space:normal;font-size:16px}
+  .why__table td{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border:0;text-align:right;font-size:14px}
+  .why__table td::before{content:attr(data-l);color:var(--hint);font-weight:500;text-align:left}
+}
