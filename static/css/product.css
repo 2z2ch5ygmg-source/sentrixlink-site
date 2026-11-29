@@ -231,7 +231,7 @@
 .sec--navy .p-steps--j .d{color:var(--on-navy-2)}
 .sec--navy .p-steps--j button:hover .v{color:#fff}
 @media (max-width:1023px){ .p-hero__vis--j .jr--mix .jr__stage,.p-hero__vis--j .jr--web .jr__stage{height:500px} }
-@media (max-width:719px){ .p-hero__vis--j .jr--mix .jr__stage{height:440px} .p-hero__vis--j .jr--web .jr__stage{height:auto;aspect-ratio:1440/806} }
+@media (max-width:719px){ .p-hero__vis--j .jr--mix .jr__stage{height:440px} .p-hero__vis--j .jr--web .jr__stage{height:auto;aspect-ratio:1920/1110} }
 /* phone widths: the stage keeps one shape (440 high at a 390 viewport) so a PC-screen beat frames the same region on every phone;
    with a fixed height the visible part of the capture changed with the viewport width and cut the highlighted cell */
 @media (max-width:599px){ .p-hero__vis--j .jr--mix .jr__stage{height:auto;aspect-ratio:350/440;max-height:560px} }

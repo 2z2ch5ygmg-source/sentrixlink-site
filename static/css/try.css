@@ -4,8 +4,8 @@
 .try__wrap{position:relative;container-type:inline-size}
 .try [hidden]{display:none!important}
 /* 무대 높이 = 브라우저 창 높이(창 줄 30px + 화면). 창이 무대 양끝에 꼭 맞아 위 제목 · 아래 설명과 같은 선에 선다(휴대폰 폭은 아래 줄이 따로 정한다) */
-.try .jr__stage{height:auto;aspect-ratio:1440/806}
-@supports (height:1cqw){ @media (min-width:600px){ .try .jr__stage{aspect-ratio:auto;height:calc(100cqw * 776 / 1440 + 30px)} } }
+.try .jr__stage{height:auto;aspect-ratio:1920/1110}
+@supports (height:1cqw){ @media (min-width:600px){ .try .jr__stage{aspect-ratio:auto;height:calc(100cqw * 1080 / 1920 + 30px)} } }
 @media (max-width:599px){ .try .jr__stage{aspect-ratio:350/440;max-height:560px} }
 
 /* 누를 자리: 주황 고리 + 말풍선 */

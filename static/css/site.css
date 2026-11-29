@@ -257,11 +257,11 @@ select.in{appearance:none;-webkit-appearance:none;padding-right:44px;background-
    (무대 끝에서 잘린 그림자가 기기 둘레에 옅은 판처럼 보였다). 안쪽 겹들은 장면 플레이어가 만드는 틀이다 */
 .jr__stage{position:relative;height:560px;display:flex;align-items:center;justify-content:center}
 .jr__stage.is-scene > div,.jr__stage.is-scene > div > div,.jr__stage .__remotion-player{overflow:visible!important}
-.jr--web .jr__stage{height:auto;aspect-ratio:1440/806}
+.jr--web .jr__stage{height:auto;aspect-ratio:1920/1110}
 .jr--mix .jr__stage{height:540px}
 .jr__still{display:block;max-width:100%;max-height:100%}
 .jr__still--phone{height:calc(100% - 28px);width:auto;border-radius:34px;box-shadow:0 0 0 8px #1C1C1E,0 22px 28px -12px rgba(17,24,42,0.32)}
-.jr__still--web,.jr__still--excel{width:100%;border-radius:12px;box-shadow:0 0 0 1px var(--line),0 18px 40px -16px rgba(17,24,42,0.22)}
+.jr__still--web,.jr__still--excel{width:100%;aspect-ratio:1920/1080;object-fit:cover;object-position:left top;border-radius:12px;box-shadow:0 0 0 1px var(--line),0 18px 40px -16px rgba(17,24,42,0.22)}
 @media (max-width:599px){ .jr__still--phone{height:calc(100% - 36px)} .jr__still--web,.jr__still--excel{width:calc(100% - 20px)} }
 .jr__stage.is-scene{display:block}
 .jr__cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-height:52px;font-size:16px;line-height:1.5;color:var(--muted)}
