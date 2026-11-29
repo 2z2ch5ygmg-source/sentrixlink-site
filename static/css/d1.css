@@ -144,3 +144,31 @@ body[data-page="cp"] .try__hot,body[data-page="cp"] .try__ring{animation:none;bo
   .why__table td{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border:0;text-align:right;font-size:14px}
   .why__table td::before{content:attr(data-l);color:var(--hint);font-weight:500;text-align:left}
 }
+
+/* 2026-11-29 2차(사용자 지적 3건): 왼쪽 정렬 때문에 내용 폭으로 줄어든 그림 · 표를 다시 줄 폭 전체로,
+   공급 단계 줄은 떠 보이지 않게 흰 카드 한 줄로, 강조할 곳(바뀐 뒤 · Sentrix Link 칸 · 단기 근무자 · 잠실 칸)에 주황을 되돌림 */
+.urgent__in>.urgent__stats,.urgent__in>.urgent__figs,.urgent__in>.urgent__chain,.flex__in>.flex__week,.flex__in>.flex__pts,.flex__in>.why__table{align-self:stretch;width:100%}
+/* 공급 단계: 흰 카드 안에서 단계(왼쪽) + 설명(오른쪽) 한 줄 */
+.urgent__chain{margin-top:0!important;justify-content:flex-start!important;text-align:left!important;gap:10px 14px;padding:22px 28px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px var(--line);color:var(--ink)!important}
+.urgent__chain span{color:var(--ink)}
+.urgent__chain i{color:#9AA0A6!important}
+.urgent__chain b{padding:6px 14px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--accent)!important;color:var(--accent-ink)}
+.urgent__chain em{flex:0 1 auto!important;margin-left:auto;padding-left:20px;border-left:1px solid var(--line);font-size:16px!important;font-weight:500;color:var(--muted)!important}
+@media (max-width:1023px){ .urgent__chain em{flex:1 1 100%!important;margin-left:0;padding:12px 0 0;border-left:0;border-top:1px solid var(--line)} }
+@media (max-width:719px){ .urgent__chain{padding:18px 20px} }
+/* 「한 번 적으면, 끝까지」: 바뀐 뒤 칸 이름 · 서비스 이름 · 화살표는 주황 */
+.fixes__head span:last-child{color:var(--accent-ink)!important;font-weight:700}
+.fixes__new small{color:var(--accent-ink)!important;font-weight:700}
+.fixes__arrow::after{color:var(--accent)!important;font-weight:700}
+.fixes a.fixes__new:hover b{color:var(--accent-ink)!important}
+/* 비교 표: Sentrix Link 칸 머리는 주황 글자 */
+.why__table thead th.is-us{color:var(--accent-ink)!important;font-size:15px}
+/* 플렉서 주간 띠: 지점마다 다른 표시(강남 잉크 선 · 잠실 주황 선 · 명동 잉크 채움) */
+.flex__week li.is-b{box-shadow:inset 0 0 0 2px var(--accent)!important}
+.flex__week li.is-b b{color:var(--accent-ink)}
+/* 구역 표지 · 단계 글자 · 흐름 화살표는 원래 주황으로 */
+.p-tag,.rp__tag,.trio__card em{color:var(--accent-ink)!important}
+.trio__arrow::before{background:var(--accent)!important} .trio__arrow::after{border-left-color:var(--accent)!important}
+@media (max-width:1023px){ .trio__arrow::after{border-top-color:var(--accent)!important;border-left-color:transparent!important} }
+body[data-page="cp"] .p-tag,body[data-page="cp"] .cp-step{color:#1570D6!important}
+.fixes__head span{padding:0 8px}
