@@ -83,7 +83,7 @@
 </section>
 <section class="pv-sec" id="p7" aria-labelledby="h7">
 <h2 id="h7">제7조 개인위치정보의 보유 목적과 보유 기간</h2>
-<div class="tbl-wrap" role="region" tabindex="0" aria-label="개인위치정보 보유 목적과 보유 기간 표"><table class="tbl" role="table"><caption class="sr-only">개인위치정보 보유 목적과 보유 기간</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">기능</th><th scope="col" role="columnheader">보유 목적</th><th scope="col" role="columnheader">보유 기간</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">사건 보고 위치</th><td role="cell">사건 대응과 사건 기록 확인</td><td role="cell">「보고 위치 1년 보관」에 따로 동의하면 보고한 날부터 1년 뒤, 동의하지 않으면 사건이 종결될 때 좌표를 지우고 지점까지 거리만 남깁니다(종결되지 않은 사건도 보고한 날부터 1년이 지나면 지웁니다)</td></tr><tr role="row"><th scope="row" role="rowheader">출퇴근 · 정정 요청 위치</th><td role="cell">근무지 반경 안 · 밖 판정, 정정 요청 승인 검토</td><td role="cell">출퇴근 기록과 같은 기간(고객사와의 서비스 계약 기간). 판정 뒤 좌표를 따로 지우지 않습니다</td></tr><tr role="row"><th scope="row" role="rowheader">행사 출퇴근 위치</th><td role="cell">행사 근무지 반경 안 · 밖 판정</td><td role="cell">행사를 마감하고 30일 뒤 좌표를 지우고 반경 안 · 밖 결과만 남깁니다</td></tr><tr role="row"><th scope="row" role="rowheader">QR 순찰 위치</th><td role="cell">순찰 지점 근처에서 찍었는지 확인</td><td role="cell">받은 날부터 90일 뒤 파기</td></tr></tbody></table></div><p>동의를 철회하면 그 기능으로 받은 개인위치정보를 바로 파기합니다. 지점까지 거리와 반경 안 · 밖 결과는 위치가 아니므로 근무 · 사건 기록에 남습니다. 파기할 때는 데이터베이스에서 지우며, 데이터베이스 백업에 남은 값은 7일 뒤 자동으로 지워집니다(위치정보법 제23조제2항, 제24조제4항).</p>
+<div class="tbl-wrap" role="region" tabindex="0" aria-label="개인위치정보 보유 목적과 보유 기간 표"><table class="tbl" role="table"><caption class="sr-only">개인위치정보 보유 목적과 보유 기간</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">기능</th><th scope="col" role="columnheader">보유 목적</th><th scope="col" role="columnheader">보유 기간</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">사건 보고 위치</th><td role="cell">사건 대응과 사건 기록 확인</td><td role="cell">「보고 위치 1년 보관」에 따로 동의하면 보고한 날부터 1년 뒤, 동의하지 않으면 사건이 종결될 때 좌표를 지우고 지점까지 거리만 남깁니다(종결되지 않은 사건도 보고한 날부터 1년이 지나면 지웁니다)</td></tr><tr role="row"><th scope="row" role="rowheader">출퇴근 위치</th><td role="cell">근무지 반경 안 · 밖 판정</td><td role="cell">근무지 반경을 판정한 뒤 바로 좌표를 지우고 거리와 판정 결과만 남깁니다</td></tr><tr role="row"><th scope="row" role="rowheader">정정 · 예외 요청 위치</th><td role="cell">정정 요청 승인 검토</td><td role="cell">요청이 처리되면(승인 · 반려 · 취소) 좌표를 지우고 거리만 남깁니다. 처리되지 않은 요청은 요청한 날부터 30일 뒤 좌표를 지웁니다</td></tr><tr role="row"><th scope="row" role="rowheader">행사 출퇴근 위치</th><td role="cell">행사 근무지 반경 안 · 밖 판정</td><td role="cell">행사를 마감하고 30일 뒤 좌표를 지우고 반경 안 · 밖 결과만 남깁니다</td></tr><tr role="row"><th scope="row" role="rowheader">QR 순찰 위치</th><td role="cell">순찰 지점 근처에서 찍었는지 확인</td><td role="cell">받은 날부터 90일 뒤 파기</td></tr></tbody></table></div><p>동의를 철회하면 그 기능으로 받은 개인위치정보를 바로 파기합니다. 지점까지 거리와 반경 안 · 밖 결과는 위치가 아니므로 근무 · 사건 기록에 남습니다. 파기할 때는 데이터베이스에서 지우며, 데이터베이스 백업에 남은 값은 7일 뒤 자동으로 지워집니다(위치정보법 제23조제2항, 제24조제4항).</p>
 </section>
 <section class="pv-sec" id="p8" aria-labelledby="h8">
 <h2 id="h8">제8조 위치정보 수집 · 이용 · 제공사실 확인자료</h2>
@@ -119,7 +119,7 @@
 </section>
 <section class="pv-sec" id="p16" aria-labelledby="h16">
 <h2 id="h16">부칙</h2>
-<p>이 약관은 Sentrix 앱 · 웹의 위치 이용 동의 기능을 배포하는 날부터 적용합니다. 약관 버전 sx-loc-v1-20261213.</p>
+<p>이 약관은 Sentrix 앱 · 웹의 위치 이용 동의 기능을 배포하는 날부터 적용합니다. 약관 버전 sx-loc-v1-20261213.</p><p>2026년 12월 13일 공지 · 2026년 12월 20일 시행: 제7조의 출퇴근 위치는 근무지 반경을 판정한 뒤 바로 지우고, 정정 · 예외 요청 위치는 요청이 처리되면 지우며 처리되지 않은 요청은 30일 뒤 지우도록 보유 기간을 줄였습니다. 이용자에게 불리하지 않은 변경이라 다시 동의를 받지 않으며, 회사는 공지일부터 이미 이 기준으로 지우고 있습니다.</p>
 </section>
 </article>
 </div>
