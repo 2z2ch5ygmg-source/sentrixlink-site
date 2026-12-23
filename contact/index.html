@@ -13,9 +13,9 @@
 <link rel="apple-touch-icon" href="/static/img/link-favicon-180.png">
 <link rel="preload" href="/static/fonts/Pretendard-Bold.subset.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="/static/css/site.css?v=ea9b76b2"><link rel="stylesheet" href="/static/css/contact.css?v=14333aef"><link rel="stylesheet" href="/static/css/d1.css?v=a7170b52">
+<link rel="stylesheet" href="/static/css/site.css?v=ea9b76b2"><link rel="stylesheet" href="/static/css/contact.css?v=b1144568"><link rel="stylesheet" href="/static/css/d1.css?v=a7170b52">
 <script>window.SL={"formKey": "b9e92fe1-3d66-457f-8d2d-3148048737d6", "preview": false}</script>
-<script src="/static/js/site.js?v=4f146e8f" defer></script>
+<script src="/static/js/site.js?v=80dade11" defer></script>
 </head>
 <body data-page="contact">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -53,15 +53,12 @@
 <div class="field"><label class="lbl" for="em">이메일</label><input class="in" id="em" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="name@company.com" required aria-describedby="emErr"><p class="err" id="emErr" hidden></p></div>
 <div class="field"><label class="lbl" for="ph">연락처 <span class="opt">선택</span></label><input class="in" id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000"></div>
 </div>
-<fieldset class="field c-fs">
-<legend class="lbl c-legend">관심 제품</legend>
-<div class="c-seg"><label><input type="radio" name="product" value="Sentrix · Sentrix HR" checked>둘 다</label><label><input type="radio" name="product" value="Sentrix">Sentrix</label><label><input type="radio" name="product" value="Sentrix HR">Sentrix HR</label><label><input type="radio" name="product" value="씨피(CP)">씨피(CP)</label></div>
-</fieldset>
 <div class="c-two">
-<div class="field"><label class="lbl" for="sites">운영 규모 <span class="opt">선택</span></label><select class="in" id="sites" name="sites" autocomplete="off"><option value="">고르기</option><option>프리랜서 팀</option><option>지점 1–3곳</option><option>지점 4–10곳</option><option>지점 11곳 이상</option></select></div>
-<div class="field"><label class="lbl" for="kind">문의 유형</label><select class="in" id="kind" name="kind" autocomplete="off"><option>도입 상담</option><option>시연 요청</option><option>베타 참여</option><option>견적</option><option>기타</option></select></div>
+<div class="field"><label class="lbl" for="staff">앱을 쓸 전체 직원 수</label><div class="c-num"><input class="in" id="staff" name="staff" type="text" inputmode="numeric" pattern="[0-9]{1,6}" maxlength="6" autocomplete="off" placeholder="예: 120" required aria-describedby="staffErr staffUnit"><span id="staffUnit">명</span></div><p class="err" id="staffErr" hidden></p></div>
+<div class="field"><label class="lbl" for="sites">고정 관리 중인 지점 수</label><div class="c-num"><input class="in" id="sites" name="sites" type="text" inputmode="numeric" pattern="[0-9]{1,6}" maxlength="6" autocomplete="off" placeholder="없으면 0" required aria-describedby="sitesErr sitesUnit"><span id="sitesUnit">곳</span></div><p class="err" id="sitesErr" hidden></p></div>
 </div>
-<div class="field"><label class="lbl" for="msg">문의 내용</label><textarea class="in" id="msg" name="message" placeholder="지점 수, 바라는 시작 시기, 지금 쓰는 방식을 적어 주시면 상담이 빨라집니다." required aria-describedby="msgErr"></textarea><p class="err" id="msgErr" hidden></p></div>
+<div class="field"><label class="lbl" for="kind">문의 유형</label><select class="in" id="kind" name="kind" autocomplete="off"><option>도입 상담</option><option>시연 요청</option><option>베타 참여</option><option>견적</option><option>기타</option></select></div>
+<div class="field"><label class="lbl" for="msg">문의 내용</label><textarea class="in" id="msg" name="message" placeholder="바라는 시작 시기, 지금 쓰는 방식을 적어 주시면 상담이 빨라집니다." required aria-describedby="msgErr"></textarea><p class="err" id="msgErr" hidden></p></div>
 <div class="stack consent c-consent">
 <label class="check"><input type="checkbox" name="consent" value="동의" required aria-describedby="consentErr">개인정보 수집·이용에 동의합니다.</label>
 <p class="small">회사명·이름·이메일·연락처를 문의 답변에만 쓰고 1년 뒤 파기합니다. <a href="/privacy/">개인정보처리방침</a></p>
@@ -80,7 +77,7 @@
 </div>
 <dl class="c-sum">
 <div class="c-sum__row"><dt>회사명</dt><dd data-out="company"></dd></div>
-<div class="c-sum__row"><dt>관심 제품</dt><dd data-out="product"></dd></div>
+<div class="c-sum__row"><dt>운영 규모</dt><dd>직원 <span data-out="staff"></span>명 · 지점 <span data-out="sites"></span>곳</dd></div>
 <div class="c-sum__row"><dt>문의 유형</dt><dd data-out="kind"></dd></div>
 </dl>
 <p class="small">시연과 견적·일정도 이 메일로 이어서 안내합니다. 답장이 보이지 않으면 스팸함을 확인해 주세요.</p>
@@ -104,7 +101,7 @@
 <div class="c-faq__list">
 <details open><summary>한 제품만 도입할 수 있나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>두 제품을 함께 쓰는 것이 기본이며, 한 제품만 쓰는 방식은 상담에서 정합니다.</p></details>
 <details><summary>지금 바로 써 볼 수 있나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>지금은 실제 화면으로 시연합니다. Sentrix · Sentrix HR은 2027년 1월 베타를 시작하며, 함께할 보안업체와 프리랜서 팀을 모집하고 있습니다. 문의 유형에서 「베타 참여」를 골라 주세요.</p></details>
-<details><summary>프리랜서 팀도 쓸 수 있나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>네. 지점이 없는 팀도 근무자 · 일정 · 정산을 같은 방식으로 씁니다. 운영 규모에서 「프리랜서 팀」을 골라 주세요.</p></details>
+<details><summary>프리랜서 팀도 쓸 수 있나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>네. 지점이 없는 팀도 근무자 · 일정 · 정산을 같은 방식으로 씁니다. 문의할 때 지점 수에 0을 적어 주세요.</p></details>
 <details><summary>보고 화면의 ECI는 무엇인가요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>사건의 위험 단계입니다. 1은 작은 소란 · 언쟁, 2는 욕설 같은 심한 언쟁, 3은 퇴장 요구, 4는 경찰 출동 · 공공기관 신고입니다. 4단계는 자동으로 중요 사건이 됩니다.</p></details>
 <details><summary>Android 휴대폰에서도 쓸 수 있나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>모바일 웹으로 씁니다. Android 앱은 준비 중입니다.</p></details>
 <details><summary>견적은 어떻게 정하나요?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>지점 수, 사용 인원, 고객사 맞춤 범위를 듣고 상담에서 정합니다.</p></details>

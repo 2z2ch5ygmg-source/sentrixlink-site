@@ -34,6 +34,7 @@
   const MSG = {
     valueMissing: '이 칸을 적어 주세요.',
     typeMismatch: '이메일 형식으로 적어 주세요. 예: name@company.com',
+    patternMismatch: '숫자만 적어 주세요. 예: 120',
     consent: '동의해야 보낼 수 있습니다.',
   };
   function fieldError(input) {
@@ -41,7 +42,7 @@
     const box = id && document.getElementById(id.split(' ')[0]);
     let msg = '';
     if (!input.validity.valid) {
-      msg = input.type === 'checkbox' ? MSG.consent : (input.validity.typeMismatch ? MSG.typeMismatch : MSG.valueMissing);
+      msg = input.type === 'checkbox' ? MSG.consent : (input.validity.typeMismatch ? MSG.typeMismatch : input.validity.patternMismatch ? MSG.patternMismatch : MSG.valueMissing);
     }
     input.setAttribute('aria-invalid', msg ? 'true' : 'false');
     if (box) { box.textContent = msg; box.hidden = !msg; }
