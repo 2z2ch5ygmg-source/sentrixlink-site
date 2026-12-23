@@ -48,7 +48,13 @@
     if (box) { box.textContent = msg; box.hidden = !msg; }
     return !msg;
   }
-  async function send(form, subject) {
+  // Inquiry mail: subject and field names in Korean. `email` keeps its name because Web3Forms uses it as the reply address.
+  const MAIL_LABEL = { company: '회사명', name: '담당자 이름', phone: '연락처', staff: '직원 수', sites: '지점 수', kind: '문의 유형', message: '문의 내용', consent: '개인정보 동의' };
+  function mailSubject(d) {
+    const kind = d.kind === '베타 참여' ? '베타 사전신청' : (d.kind || '도입 문의');
+    return `[${kind}] ${String(d.company || '').trim().slice(0, 60)} · 직원 ${d.staff}명`;
+  }
+  async function send(form) {
     const data = Object.fromEntries(new FormData(form).entries());
     if (data.botcheck) return { ok: true };
     delete data.botcheck;
@@ -57,10 +63,11 @@
       await new Promise((r) => setTimeout(r, 400));
       return { ok: true, preview: true };
     }
+    const mail = Object.fromEntries(Object.entries(data).map(([k, v]) => [MAIL_LABEL[k] || k, v]));
     const res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ access_key: cfg.formKey, subject, from_name: 'Sentrix Link', ...data }),
+      body: JSON.stringify({ access_key: cfg.formKey, subject: mailSubject(data), from_name: 'Sentrix Link', ...mail }),
     });
     const body = await res.json().catch(() => ({}));
     return { ok: res.ok && body.success !== false };
@@ -76,8 +83,7 @@
     btn.disabled = true; btn.textContent = '보내는 중…';
     if (err) err.hidden = true;
     try {
-      const kind = form.dataset.form;
-      const r = await send(form, '도입 문의');
+      const r = await send(form);
       if (!r.ok) throw new Error('send failed');
       document.dispatchEvent(new CustomEvent('sl:sent', { detail: { form, data: Object.fromEntries(new FormData(form).entries()), preview: !!r.preview } }));
     } catch (e) {
