@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="/static/css/site.css?v=ea9b76b2"><link rel="stylesheet" href="/static/css/privacy.css?v=ec763e1e"><link rel="stylesheet" href="/static/css/d1.css?v=a7170b52">
 <script>window.SL={"formKey": "b9e92fe1-3d66-457f-8d2d-3148048737d6", "preview": false}</script>
 <script src="/static/js/site.js?v=003f9c74" defer></script>
+<script src="/static/js/usage.js?v=ef941e1f" defer></script>
 </head>
 <body data-page="privacy">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -44,11 +45,11 @@
 <h1 class="pv-h1"><span class="pv-eyebrow">홈페이지 </span>개인정보처리방침</h1>
 <p class="pv-lead">NID는 「개인정보 보호법」 제30조에 따라 Sentrix Link 홈페이지에서 받는 개인정보와 정보주체의 권리를 아래와 같이 안내합니다. Sentrix, Sentrix HR, 씨피를 쓰는 분은 위에서 해당 서비스를 고르세요.</p>
 </div>
-<label class="pv-ver">버전<select class="pv-vsel" aria-label="처리방침 버전"><option>현재 · 2026-11-06 시행</option></select></label>
+<label class="pv-ver">버전<select class="pv-vsel" aria-label="처리방침 버전" autocomplete="off" onchange="location.href=this.value"><option value="/privacy/" selected>현재 · 2026-12-24 공지</option><option value="/privacy/2026-11-06/">이전 · 2026-11-06 시행</option></select></label>
 </div>
 <section class="pv-labels" aria-labelledby="labTitle">
 <h2 id="labTitle">한눈에 보기</h2>
-<ul><li><a href="#p2"><span>수집 항목</span><strong>도입 문의 정보</strong></a></li><li><a href="#p1"><span>처리 목적</span><strong>도입 문의 답변</strong></a></li><li><a href="#p3"><span>보유 기간</span><strong>1년 뒤 파기</strong></a></li><li><a href="#p6"><span>처리 위탁</span><strong>폼 서비스 업체</strong></a></li><li><a href="#p7"><span>국외 이전</span><strong>Web3Forms(인도) · GitHub(미국)</strong></a></li><li><a href="#p11"><span>고충 처리</span><strong>보호책임자 연락처</strong></a></li></ul>
+<ul><li><a href="#p2"><span>수집 항목</span><strong>도입 문의 정보, 이용 기록</strong></a></li><li><a href="#p1"><span>처리 목적</span><strong>도입 문의 답변, 홈페이지 개선</strong></a></li><li><a href="#p3"><span>보유 기간</span><strong>문의 1년, 이용 기록 90일</strong></a></li><li><a href="#p6"><span>처리 위탁</span><strong>폼 서비스, 홈페이지와 서버 운영 업체</strong></a></li><li><a href="#p7"><span>국외 이전</span><strong>Web3Forms(인도) · GitHub(미국)</strong></a></li><li><a href="#p11"><span>고충 처리</span><strong>보호책임자 연락처</strong></a></li></ul>
 </section>
 </div>
 </section>
@@ -59,15 +60,15 @@
 <article class="pv-art">
 <section class="pv-sec" id="p1" aria-labelledby="h1">
 <h2 id="h1">1. 처리 목적</h2>
-<p>NID가 직접 처리합니다.</p><ul class="pv-list"><li>도입 문의에 답하고 상담 일정을 잡습니다.</li></ul><p>이 목적 외에는 쓰지 않으며, 목적이 바뀌면 「개인정보 보호법」 제18조에 따라 따로 동의를 받는 등 필요한 조치를 합니다.</p>
+<p>NID가 직접 처리합니다.</p><ul class="pv-list"><li>도입 문의에 답하고 상담 일정을 잡습니다.</li><li>홈페이지를 고치고 개선하기 위해 이용 통계를 만듭니다.</li></ul><p>이 목적 외에는 쓰지 않으며, 목적이 바뀌면 「개인정보 보호법」 제18조에 따라 따로 동의를 받는 등 필요한 조치를 합니다.</p>
 </section>
 <section class="pv-sec" id="p2" aria-labelledby="h2">
 <h2 id="h2">2. 처리하는 개인정보 항목</h2>
-<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리하는 개인정보 항목 표"><table class="tbl tbl--c3" role="table"><caption class="sr-only">처리하는 개인정보 항목</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">구분</th><th scope="col" role="columnheader">항목</th><th scope="col" role="columnheader">수집 방법</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">도입 문의</th><td role="cell" data-label="항목">필수: 회사명, 담당자 이름, 이메일, 앱을 쓸 전체 직원 수, 고정 관리 중인 지점 수, 문의 유형, 문의 내용<br>선택: 연락처</td><td role="cell" data-label="수집 방법">문의 양식 · 동의</td></tr><tr role="row"><th scope="row" role="rowheader">자동 수집</th><td role="cell" data-label="항목">접속 IP 주소</td><td role="cell" data-label="수집 방법">홈페이지 호스팅 업체(GitHub)가 보안 목적으로 기록</td></tr></tbody></table></div><p>홈페이지는 회원가입이나 로그인 없이 씁니다.</p>
+<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리하는 개인정보 항목 표"><table class="tbl tbl--c3" role="table"><caption class="sr-only">처리하는 개인정보 항목</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">구분</th><th scope="col" role="columnheader">항목</th><th scope="col" role="columnheader">수집 방법</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">도입 문의</th><td role="cell" data-label="항목">필수: 회사명, 담당자 이름, 이메일, 앱을 쓸 전체 직원 수, 고정 관리 중인 지점 수, 문의 유형, 문의 내용<br>선택: 연락처</td><td role="cell" data-label="수집 방법">문의 양식 · 동의</td></tr><tr role="row"><th scope="row" role="rowheader">자동 수집</th><td role="cell" data-label="항목">접속 IP 주소</td><td role="cell" data-label="수집 방법">홈페이지 호스팅 업체(GitHub)가 보안 목적으로 기록</td></tr><tr role="row"><th scope="row" role="rowheader">이용 기록<br>(2026년 12월 31일부터)</th><td role="cell" data-label="항목">이 브라우저로 처음 방문할 때 들어온 경로(광고 링크 표시 · 다른 사이트의 도메인), 「도입 문의」를 눌렀는지, 앱 받기 링크를 눌렀는지, 그 시각. 이름 · 이메일 · 문의 내용 · 연 화면 · IP 주소는 넣지 않음. 브라우저는 서버의 비밀 키로 바꾼 번호로만 저장</td><td role="cell" data-label="수집 방법">자동 생성 · 「개인정보 보호법」 제15조제1항제6호(정당한 이익: 홈페이지 개선). 9. 자동 수집 장치에서 「이용 통계 보내기」를 끄면 수집하지 않음</td></tr><tr role="row"><th scope="row" role="rowheader">이용 기록을 받는 서버의 접속 기록<br>(2026년 12월 31일부터)</th><td role="cell" data-label="항목">접속 IP 주소. 한꺼번에 많이 보내는 것을 막기 위해 IP 주소를 그날만 쓰는 값으로 바꾸어 횟수를 셈</td><td role="cell" data-label="수집 방법">자동 수집(보안 목적)</td></tr></tbody></table></div><p>홈페이지는 회원가입이나 로그인 없이 씁니다.</p>
 </section>
 <section class="pv-sec" id="p3" aria-labelledby="h3">
 <h2 id="h3">3. 처리 및 보유 기간</h2>
-<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리 및 보유 기간 표"><table class="tbl tbl--c2" role="table"><caption class="sr-only">처리 및 보유 기간</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">구분</th><th scope="col" role="columnheader">보유 기간</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">도입 문의</th><td role="cell" data-label="보유 기간">답변을 마친 날부터 1년 뒤 파기</td></tr></tbody></table></div>
+<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리 및 보유 기간 표"><table class="tbl tbl--c2" role="table"><caption class="sr-only">처리 및 보유 기간</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">구분</th><th scope="col" role="columnheader">보유 기간</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">도입 문의</th><td role="cell" data-label="보유 기간">답변을 마친 날부터 1년 뒤 파기</td></tr><tr role="row"><th scope="row" role="rowheader">이용 기록</th><td role="cell" data-label="보유 기간">원본 기록은 90일 뒤 자동 삭제(브라우저별 기록은 마지막으로 기록을 보낸 날부터 90일 뒤). 개인을 알아볼 수 없는 하루 합계는 25개월 보관 뒤 삭제</td></tr><tr role="row"><th scope="row" role="rowheader">이용 기록을 받는 서버의 접속 기록</th><td role="cell" data-label="보유 기간">IP 주소가 든 접속 기록은 30일 뒤 자동 삭제. 횟수를 세는 값은 이틀 뒤 자동 삭제</td></tr></tbody></table></div>
 </section>
 <section class="pv-sec" id="p4" aria-labelledby="h4">
 <h2 id="h4">4. 파기 절차와 방법</h2>
@@ -79,7 +80,7 @@
 </section>
 <section class="pv-sec" id="p6" aria-labelledby="h6">
 <h2 id="h6">6. 처리 위탁</h2>
-<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리 위탁 표"><table class="tbl tbl--c2" role="table"><caption class="sr-only">처리 위탁</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">수탁 업체</th><th scope="col" role="columnheader">맡기는 일</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Web3Creative (Web3Forms)</th><td role="cell" data-label="맡기는 일">도입 문의 전달</td></tr><tr role="row"><th scope="row" role="rowheader">GitHub, Inc. (GitHub Pages)</th><td role="cell" data-label="맡기는 일">홈페이지 운영</td></tr></tbody></table></div><p>위탁 계약에는 「개인정보 보호법」 제26조에서 정한 내용을 적고, 수탁 업체가 안전하게 처리하는지 감독합니다.</p>
+<div class="tbl-wrap" role="region" tabindex="0" aria-label="처리 위탁 표"><table class="tbl tbl--c2" role="table"><caption class="sr-only">처리 위탁</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">수탁 업체</th><th scope="col" role="columnheader">맡기는 일</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Web3Creative (Web3Forms)</th><td role="cell" data-label="맡기는 일">도입 문의 전달</td></tr><tr role="row"><th scope="row" role="rowheader">GitHub, Inc. (GitHub Pages)</th><td role="cell" data-label="맡기는 일">홈페이지 운영</td></tr><tr role="row"><th scope="row" role="rowheader">Microsoft (Azure)</th><td role="cell" data-label="맡기는 일">이용 기록을 받아 보관하는 서버와 데이터베이스(대한민국 중부 리전, 2026년 12월 31일부터)</td></tr></tbody></table></div><p>위탁 계약에는 「개인정보 보호법」 제26조에서 정한 내용을 적고, 수탁 업체가 안전하게 처리하는지 감독합니다.</p>
 </section>
 <section class="pv-sec" id="p7" aria-labelledby="h7">
 <h2 id="h7">7. 국외 이전</h2>
@@ -91,7 +92,7 @@
 </section>
 <section class="pv-sec" id="p9" aria-labelledby="h9">
 <h2 id="h9">9. 자동 수집 장치(쿠키)</h2>
-<p>홈페이지는 쿠키를 쓰지 않습니다.</p>
+<p>홈페이지는 쿠키를 쓰지 않습니다.</p><h3>이용 통계</h3><p>2026년 12월 31일부터 이용 통계를 위해 브라우저마다 무작위 번호를 하나 만들어 브라우저 저장공간에 둡니다. 이 번호는 쿠키가 아니며, 광고 식별자나 기기 이름으로 만들지 않습니다. 보내지 못한 이용 기록은 브라우저 저장공간에 최대 72시간 모아 두었다가 보냅니다.</p><label class="check"><input type="checkbox" data-usage-send="2026-12-31" autocomplete="off" disabled>이용 통계 보내기</label><p>이 칸을 끄면 더 보내지 않고, 모아 둔 기록과 무작위 번호를 지웁니다. 지금 미리 꺼 둘 수도 있습니다. 이미 보낸 기록은 90일이 지나면 자동으로 삭제됩니다. 끄더라도 홈페이지는 그대로 쓸 수 있습니다. 브라우저의 Global Privacy Control 신호가 켜져 있으면 이용 기록을 보내지 않으며, 이 칸도 꺼진 채로 있습니다.</p>
 </section>
 <section class="pv-sec" id="p10" aria-labelledby="h10">
 <h2 id="h10">10. 정보주체의 권리</h2>
@@ -107,7 +108,7 @@
 </section>
 <section class="pv-sec" id="p13" aria-labelledby="h13">
 <h2 id="h13">13. 처리방침 변경</h2>
-<p>2026년 12월 24일 정정: 실제 운영과 다르게 적은 내용을 바로잡았습니다. 개인정보를 처리하는 방법이 바뀐 것은 아닙니다.</p><div class="tbl-wrap" role="region" tabindex="0" aria-label="2026년 12월 24일 정정 바뀌기 전과 후 표"><table class="tbl tbl--c3" role="table"><caption class="sr-only">2026년 12월 24일 정정 바뀌기 전과 후</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">바뀐 곳</th><th scope="col" role="columnheader">바뀌기 전</th><th scope="col" role="columnheader">바뀐 뒤</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">2. 처리하는 개인정보 항목<br>도입 문의</th><td role="cell" data-label="바뀌기 전">필수: 회사명, 담당자 이름, 이메일, 문의 내용<br>선택: 연락처, 운영 지점 수</td><td role="cell" data-label="바뀐 뒤">필수: 회사명, 담당자 이름, 이메일, 앱을 쓸 전체 직원 수, 고정 관리 중인 지점 수, 문의 유형, 문의 내용<br>선택: 연락처</td></tr><tr role="row"><th scope="row" role="rowheader">맨 위 버전 표시</th><td role="cell" data-label="바뀌기 전">2026-11-02 시행 예정</td><td role="cell" data-label="바뀐 뒤">2026-11-06 시행</td></tr></tbody></table></div><p>이 처리방침은 2026년 11월 6일부터 적용합니다. 내용이 바뀌면 시행 7일 전부터 홈페이지에 알리고, 바뀌기 전과 후를 나란히 보여 드립니다. 이전 처리방침은 맨 위 버전 선택에서 볼 수 있습니다.</p>
+<p>2026년 12월 24일 개정 · 공지, 2026년 12월 31일 시행: 이용 기록 수집을 더했습니다. 이용 기록은 2026년 12월 31일부터 모으기 시작하며, 그 전에는 모으지 않습니다. 나머지 내용은 바뀌지 않았습니다.</p><div class="tbl-wrap" role="region" tabindex="0" aria-label="2026년 12월 24일 바뀌기 전과 후 표"><table class="tbl tbl--c3" role="table"><caption class="sr-only">2026년 12월 24일 바뀌기 전과 후</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">바뀐 곳</th><th scope="col" role="columnheader">바뀌기 전</th><th scope="col" role="columnheader">바뀐 뒤</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">1. 처리 목적</th><td role="cell" data-label="바뀌기 전">이용 통계 없음</td><td role="cell" data-label="바뀐 뒤">홈페이지를 고치고 개선하기 위한 이용 통계를 더함</td></tr><tr role="row"><th scope="row" role="rowheader">2. 처리하는 개인정보 항목</th><td role="cell" data-label="바뀌기 전">이용 기록 없음</td><td role="cell" data-label="바뀐 뒤">첫 방문 때 들어온 경로, 「도입 문의」와 앱 받기 링크를 눌렀는지를 더함. 이용 기록을 받는 서버의 접속 기록(IP 주소)을 더함</td></tr><tr role="row"><th scope="row" role="rowheader">3. 처리 및 보유 기간</th><td role="cell" data-label="바뀌기 전">이용 기록 없음</td><td role="cell" data-label="바뀐 뒤">원본 90일, 하루 합계 25개월, 받는 서버의 접속 기록 30일을 더함</td></tr><tr role="row"><th scope="row" role="rowheader">6. 처리 위탁</th><td role="cell" data-label="바뀌기 전">Microsoft (Azure) 없음</td><td role="cell" data-label="바뀐 뒤">이용 기록 보관을 맡기는 Microsoft (Azure)를 더함(대한민국에 저장)</td></tr><tr role="row"><th scope="row" role="rowheader">9. 자동 수집 장치</th><td role="cell" data-label="바뀌기 전">이용 통계 없음</td><td role="cell" data-label="바뀐 뒤">브라우저 무작위 번호와 끄는 방법을 더함</td></tr></tbody></table></div><p>2026년 12월 24일 정정: 실제 운영과 다르게 적은 내용을 바로잡았습니다. 개인정보를 처리하는 방법이 바뀐 것은 아닙니다.</p><div class="tbl-wrap" role="region" tabindex="0" aria-label="2026년 12월 24일 정정 바뀌기 전과 후 표"><table class="tbl tbl--c3" role="table"><caption class="sr-only">2026년 12월 24일 정정 바뀌기 전과 후</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">바뀐 곳</th><th scope="col" role="columnheader">바뀌기 전</th><th scope="col" role="columnheader">바뀐 뒤</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">2. 처리하는 개인정보 항목<br>도입 문의</th><td role="cell" data-label="바뀌기 전">필수: 회사명, 담당자 이름, 이메일, 문의 내용<br>선택: 연락처, 운영 지점 수</td><td role="cell" data-label="바뀐 뒤">필수: 회사명, 담당자 이름, 이메일, 앱을 쓸 전체 직원 수, 고정 관리 중인 지점 수, 문의 유형, 문의 내용<br>선택: 연락처</td></tr><tr role="row"><th scope="row" role="rowheader">맨 위 버전 표시</th><td role="cell" data-label="바뀌기 전">2026-11-02 시행 예정</td><td role="cell" data-label="바뀐 뒤">2026-11-06 시행</td></tr></tbody></table></div><p>이전 처리방침은 2026년 11월 6일부터 적용했습니다. 내용이 바뀌면 시행 7일 전부터 홈페이지에 알리고, 바뀌기 전과 후를 나란히 보여 드립니다. 이전 처리방침은 맨 위 버전 선택에서 볼 수 있습니다.</p>
 </section>
 </article>
 </div>
