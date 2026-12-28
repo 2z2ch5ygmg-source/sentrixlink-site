@@ -381,3 +381,6 @@ a.bro:hover{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 
 /* 주황 원 안 번호는 흰색(.xl-notes span 색에 지지 않게) */
 .xl-notes .xpin-key,.xpins .xpin b{color:#FFFFFF}
+
+/* 첫 화면과 제품 쪽의 상단 바와 같은 단추 (2026-12-28) */
+.site-header .hactions .btn{border-radius:10px;font-weight:700}.site-header .hactions .btn--primary,.site-header .hactions .btn--primary:hover{background:#d14f00;color:#fff}.site-header .gnav{align-items:center}
