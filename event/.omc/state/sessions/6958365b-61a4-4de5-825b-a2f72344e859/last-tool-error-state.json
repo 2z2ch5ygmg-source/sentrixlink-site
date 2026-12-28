@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"cd /private/tmp/claude-501/main2; rm -rf hero; U=http://127.0.0.1:18995/event/index.html; curl -s -o /dev/null -w '%{http_code}\\\\n' $U; uptime | sed 's/.*load/load/'; timeout 25 node hero....",
-  "error": "Exit code 1\n000\nload averages: 155.87 109.24 82.60\nnode:internal/process/promises:394\n    triggerUncaughtException(err, true /* fromPromise */);\n    ^\n\npage.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:18995/event/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:18995/event/index.html\", waiting until \"commit\"\n\n    at /private/tmp/claude-501/main2/hero.cjs:4:29 {\n  log: [\n    '  - navigating to \"http://127.0.0.1:18995/event/index.html\", waiting until \"commit\"'\n  ],\n  name: 'Error...",
-  "timestamp": "2026-12-28T06:37:51.948Z",
-  "retry_count": 1
-}
