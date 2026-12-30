@@ -55,6 +55,8 @@
 .pv-list{display:flex;flex-direction:column;gap:8px}
 .pv-list li{position:relative;padding-left:18px;font-size:17px;line-height:1.7;color:var(--ink-2)}
 .pv-list li::before{content:"";position:absolute;left:2px;top:12px;width:5px;height:5px;border-radius:50%;background:#9095A3}
+.pv-num li{padding-left:0}
+.pv-num li::before{content:none}
 
 /* item tables */
 .tbl-wrap{overflow-x:auto;overscroll-behavior-x:contain;min-width:0}
